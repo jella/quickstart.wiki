@@ -1,3 +1,3 @@
 quikstart docker
 
-[text](docker)
+[text](/docker)
