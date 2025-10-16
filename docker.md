@@ -52,3 +52,6 @@ Após instalar, execute o comando `sudo usermod -aG docker $USER` e reinicie sua
 | `docker network ls`                       | Lista redes Docker                                        | Importante em aplicações compostas.                                                             |
 | `docker compose up -d`                    | Sobe todos os serviços do `docker-compose.yml`             | `-d` roda em background.                                                                        |
 | `docker compose down`                     | Para e remove containers e redes criados pelo Compose     | Limpa o ambiente criado pelo Compose.                                                           |
+
+[Desvendando Docke - Alura](https://www.alura.com.br/artigos/desvendando-o-dockerfile)
+
